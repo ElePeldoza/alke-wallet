@@ -1,0 +1,247 @@
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+
+body{
+    background:#F4F6FB;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.logo{
+    color:#5D5FEF;
+    font-size:45px;
+}
+
+.card{
+    border-radius:25px;
+}
+
+.form-control{
+    border-radius:12px;
+    padding:14px;
+}
+
+.btn-primary{
+    background:#5D5FEF;
+    border:none;
+    border-radius:12px;
+    padding:14px;
+}
+
+.btn-primary:hover{
+    background:#4C4ED9;
+}
+
+a{
+    text-decoration:none;
+}
+
+
+/* PANTALLA DE BIENVENIDA*/
+
+.display-1{
+    font-size:90px;
+}
+
+.btn{
+    border-radius:15px;
+}
+
+.logo{
+    letter-spacing:2px;
+}
+
+/*desposit*/
+
+.btn-outline-primary{
+
+    border-radius:15px;
+
+}
+
+.alert{
+
+    border-radius:15px;
+
+}
+
+.card{
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+/*send money*/
+
+
+.contacto{
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.contacto:hover{
+
+    background:#5D5FEF;
+
+    color:white;
+
+}
+
+/*TRANSACTIONS*/
+
+#listaMovimientos .card{
+
+    border-radius:18px;
+
+    transition:.25s;
+
+}
+
+#listaMovimientos .card:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 .5rem 1rem rgba(0,0,0,.15);
+
+}
+
+
+/*====================================
+            INDEX
+====================================*/
+
+.welcome-page{
+
+    background:linear-gradient(135deg,#5D5FEF,#8A7BFF);
+
+}
+
+.welcome-card{
+
+    border-radius:30px;
+
+}
+
+.wallet-icon{
+
+    width:120px;
+
+    height:120px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#EEF1FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.wallet-icon i{
+
+    font-size:60px;
+
+    color:#5D5FEF;
+
+}
+
+.logo{
+
+    letter-spacing:2px;
+
+    color:#5D5FEF;
+
+}
+
+.welcome-card p{
+
+    font-size:18px;
+
+    line-height:1.6;
+
+}
+
+.welcome-card .btn{
+
+    border-radius:15px;
+
+    padding:14px;
+
+    font-weight:600;
+
+}
+
+/*====================================
+            MENU
+====================================*/
+
+.saldo-card{
+
+    background:linear-gradient(135deg,#5D5FEF,#7B61FF);
+
+    border-radius:25px;
+
+}
+
+.icon-circle{
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#EEF1FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:10px;
+
+    transition:.3s;
+
+}
+
+.icon-circle i{
+
+    font-size:28px;
+
+    color:#5D5FEF;
+
+}
+
+.icon-circle:hover{
+
+    transform:scale(1.08);
+
+    background:#5D5FEF;
+
+}
+
+.icon-circle:hover i{
+
+    color:white;
+
+}
