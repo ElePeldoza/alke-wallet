@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Enviar Dinero</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet" href="CSS/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar bg-white shadow-sm">
+
+<div class="container">
+
+<a href="menu.html" class="btn btn-outline-primary">
+
+<i class="bi bi-arrow-left"></i>
+
+</a>
+
+<h4>Enviar dinero</h4>
+
+<div></div>
+
+</div>
+
+</nav>
+
+<div class="container mt-4">
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<div class="card shadow border-0">
+
+<div class="card-body">
+
+<h5 class="mb-3">
+
+Buscar contacto
+
+</h5>
+
+<input
+type="text"
+id="buscar"
+class="form-control"
+placeholder="Buscar contacto">
+
+<ul
+id="listaContactos"
+class="list-group mt-3">
+
+<li class="list-group-item contacto">
+
+Juan Pérez
+
+</li>
+
+<li class="list-group-item contacto">
+
+María Soto
+
+</li>
+
+<li class="list-group-item contacto">
+
+Pedro González
+
+</li>
+
+<li class="list-group-item contacto">
+
+Camila Rojas
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-lg-6">
+
+<div class="card shadow border-0">
+
+<div class="card-body">
+
+<h5>
+
+Transferencia
+
+</h5>
+
+<div class="mb-3">
+
+<label>
+
+Contacto
+
+</label>
+
+<input
+type="text"
+id="contacto"
+class="form-control">
+
+</div>
+
+<div class="mb-3">
+
+<label>
+
+Monto
+
+</label>
+
+<input
+type="number"
+id="montoEnviar"
+class="form-control">
+
+</div>
+
+<button
+id="btnEnviar"
+class="btn btn-primary w-100">
+
+Enviar dinero
+
+</button>
+
+<div id="mensajeTransferencia" class="mt-3"></div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="JS/sendmoney.js"></script>
+
+</body>
+
+</html>
